@@ -42,15 +42,15 @@ iface br0 inet manual
 
 **Bridge ports forwarding**
 
-![Bridge ports forwarding](screenshots/01-bridge-forwarding.png)
+![Bridge ports forwarding](screenshots/01-bridge-forwarding.jpeg)
 
 **Kali to Victim ping**
 
-![Successful ping](screenshots/02-ping-success.png)
+![Successful ping](screenshots/02-ping-success.jpeg)
 
 **Baseline MAC table**
 
-![Baseline MAC table](screenshots/03-baseline-mac-table.png)
+![Baseline MAC table](screenshots/03-baseline-mac-table.jpeg)
 
 ## Troubleshooting: why not EVE-NG?
 
