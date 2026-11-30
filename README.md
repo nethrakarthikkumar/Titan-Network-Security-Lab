@@ -38,6 +38,20 @@ iface br0 inet manual
 - Kali to Victim ping: 4/4 replies, 0% packet loss
 - Baseline MAC table: Kali learned on `enp0s8`, Victim on `enp0s9`
 
+### Evidence
+
+**Bridge ports forwarding**
+
+![Bridge ports forwarding](screenshots/01-bridge-forwarding.png)
+
+**Kali to Victim ping**
+
+![Successful ping](screenshots/02-ping-success.png)
+
+**Baseline MAC table**
+
+![Baseline MAC table](screenshots/03-baseline-mac-table.png)
+
 ## Troubleshooting: why not EVE-NG?
 
 I first tried EVE-NG in VirtualBox on an AMD Windows laptop. Nested virtualization was unavailable, and `msinfo32` showed Windows virtualization-based security running. Initial changes did not stop it. Rather than weaken the laptop's security further, I restored the protections and redesigned the lab so it needs no nested virtualization.
